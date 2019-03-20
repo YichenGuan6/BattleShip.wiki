@@ -1,0 +1,1 @@
+List (no need for graphics in this basic document) what assets, in this case 
