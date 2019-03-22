@@ -6,6 +6,6 @@ Battleship is a guessing game for two players. It is played on ruled grids on wh
 * iOS
 * Windows，
 # Visual style
-*3D
+* 3D
 # Audio style
-*Rock music
+* Rock music
