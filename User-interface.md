@@ -1,1 +1,1 @@
-For any of the screens, you have noted, describe the details. Be particular for the in-game interaction the player does.
+When the player enters the page, the registration or login interface pops up and asks if there is novice teaching. The player can select different modes and click to enter the game.
