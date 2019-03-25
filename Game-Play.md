@@ -1,1 +1,2 @@
-rule
+# rule
+Place the boat on the game table. Each player has a total of five ships. Each ship occupies two to five grids. Each player takes turns to shoot. If the shooting is successful, a shooting screen appears. If the shooting fails, the player is notified of the miss. The player who first shot down all the battleships won.
