@@ -1,0 +1,1 @@
+C# Coding Standards for BattleShip
