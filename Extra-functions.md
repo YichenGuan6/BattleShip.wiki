@@ -3,7 +3,7 @@ New or improved functionalities
 FORMATING PENDING!!!
 
 
-Add back button to score menu.
+Add "Back to menu." button to score menu.
 
 Add next or continue from score page.
 
